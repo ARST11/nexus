@@ -3,12 +3,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>NEXUS — Studio de création</title>
 <meta name='description' content='NEXUS, studio de création fictif : une expérience web de motion design où un fil unique traverse l’image, le mouvement, le code et le son.'><meta name='theme-color' content='#1F2BFF'><meta property='og:title' content='NEXUS — Studio de création'><meta property='og:description' content='Un fil unique traverse l’image, le mouvement, le code et le son.'><meta property='og:type' content='website'>
-<meta name="claude:search" content="Site vitrine d’un studio de création imaginaire, NEXUS, où un fil unique traverse toute la page au scroll. Intro animée, manifeste, quatre scènes plein écran (image, mouvement, code, son), tunnel en perspective, trois projets, méthode en quatre gestes et ambiance sonore activable. Typographie à largeur variable, champs de couleur outremer et brume. Proche d’un portfolio de studio de motion design.">
+<meta name="claude:search" content="Site vitrine d’un studio de création imaginaire, NEXUS, où un fil unique traverse toute la page au scroll. Intro animée, manifeste, quatre scènes plein écran (image, mouvement, code, son), tunnel en perspective, trois projets, méthode en quatre gestes et ambiance sonore activable. Les lettres réagissent au pointeur. Typographie à largeur variable, champs de couleur outremer et brume. Proche d’un portfolio de studio de motion design.">
 <script>document.documentElement.className='js'</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Newsreader:opsz,wght@6..72,300..600&display=swap" rel="stylesheet">
 <style>
-:root{--ou:#1F2BFF;--br:#E6EAF2;--en:#0B1060;--sa:#FFB800;--gb:#8C95B8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--ou:#1F2BFF;--br:#EEEBE4;--en:#0B1060;--sa:#FF9A1F;--gb:#8C95B8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--ou);scroll-padding-top:env(safe-area-inset-top,0px)}
 html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
@@ -20,7 +20,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--sa);outline-offset:
 .nv a{color:inherit;text-decoration:none;margin-left:1.6rem;pointer-events:auto;padding:.5rem 0}.nv .lg{margin:0;--wg:800}
 .thw{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:6}
 .thw path{fill:none;stroke:var(--sa);stroke-width:2.5;stroke-linecap:round;transition:stroke .5s}
-body.lt .thw path{stroke:var(--en)}
+body.lt .thw path{stroke:var(--en)}.thw circle{fill:var(--sa);transition:fill .5s}body.lt .thw circle{fill:var(--en)}
 #it{display:none;position:fixed;inset:0;z-index:100;background:var(--ou);color:var(--br);place-items:center;align-content:center}
 .js #it{display:grid}
 .iw{font-size:17vw;display:flex;overflow:hidden;--w:60;--wg:800;line-height:.9;padding-bottom:.08em}
@@ -62,6 +62,8 @@ footer{position:absolute;bottom:1.5rem;left:0;right:0;font-size:.9rem;color:var(
 .v1 .vi::before{background:repeating-radial-gradient(circle at 70% 40%,var(--sa) 0 6px,transparent 6px 26px)}.v2 .vi::before{background:repeating-linear-gradient(100deg,var(--br) 0 14px,transparent 14px 40px)}.v3 .vi::before{background:radial-gradient(var(--sa) 3px,transparent 3.5px) 0 0/28px 28px}
 @media(min-width:800px){.wk{grid-template-columns:1fr 1fr}.wk:nth-child(odd) .vs{order:2}}
 @media(max-height:700px){.cd{display:none}}
+.mh,.tv>h2{overflow:hidden;padding-bottom:.08em}.cu{display:grid;place-items:center;color:#fff;font:600 .6rem Anybody,Arial,sans-serif}
+.bt{overflow:hidden;isolation:isolate;transition:color .4s}.bt::before{content:'';position:absolute;inset:0;background:var(--en);transform:translateY(101%);transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:-1}.bt:hover::before,.bt:focus-visible::before{transform:none}.bt:hover,.bt:focus-visible{color:var(--br)}
 @media(min-width:800px){.sl li{grid-template-columns:5rem 1.2fr 1fr}.sl p{grid-column:3}}
 @media(max-width:799px){.trk{display:block;width:auto}.pn{min-height:88svh;flex:none}.hd{display:none}.mb{display:block}}
 .rm .trk{display:block;width:auto}.rm .pn{min-height:88svh;flex:none}
@@ -70,7 +72,7 @@ footer{position:absolute;bottom:1.5rem;left:0;right:0;font-size:.9rem;color:var(
 <a class="sk2" href="#mf">Aller au contenu</a>
 <div id="it"><h2 class="iw">NEXUS</h2><svg aria-hidden='true'><path/></svg><button id="sk" aria-label="Passer l’intro">Passer</button></div>
 <nav class="nv" aria-label="Navigation"><a class="lg" href="#top">NEXUS</a><div><a class="hd" href="#mf">Manifeste</a><a class="hd" href="#cr">Croisements</a><a class='hd' href='#tv'>Travaux</a><a class='hd' href='#me'>Méthode</a><a class='hd' href='#ct'>Contact</a><button class='sb' id='snd' aria-pressed='false'>Son coupé</button><button class='mb' id='mb' aria-expanded='false' aria-controls='mn'>Menu</button></div></nav><div class='mn' id='mn' hidden><a href='#mf'>Manifeste</a><a href='#cr'>Croisements</a><a href='#tv'>Travaux</a><a href='#me'>Méthode</a><a href='#ct'>Contact</a></div>
-<div class="thw" aria-hidden="true"><svg id="th"><path/></svg></div>
+<div class="thw" aria-hidden="true"><svg id='th'><path/><circle r='7'/></svg></div>
 <main>
 <header id="top" class="hero"><p class="sub">Un studio où l’image, le mouvement, le code et le son se croisent.</p><h1 class="hw">NEXUS</h1><span class="hint">Défiler</span></header>
 <section class="wipe" id="mf" data-lt style="--prev:var(--ou);--bg:var(--br)"><div class="fd"><p class="mt">Une idée n’existe vraiment que lorsqu’elle traverse plusieurs disciplines. Nous tirons un fil entre l’image, le mouvement, le code et le son, jusqu’à ce que le nœud tienne.</p></div></section>
@@ -117,13 +119,13 @@ function build(){const W=D.documentElement.clientWidth,H=D.body.offsetHeight,n=M
 for(let i=1;i<=n;i++){const y0=H*(i-1)/n,dy=H/n,x=W*(i%2?.88:.1);d+=`C${px} ${y0+dy*.6} ${x} ${y0+dy*.4} ${x} ${y0+dy}`;px=x}
 sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.setAttribute('width',W);sv.setAttribute('height',H);pa.setAttribute('d',d);L=pa.getTotalLength();pa.style.strokeDasharray=L}
 ScrollTrigger.addEventListener('refresh',build);build();
-gsap.ticker.add(()=>{pa.style.strokeDashoffset=L*(1-Math.min(1,pr.v+.015))});
+const hd=$('circle',sv);let lv=0,sw=2.5;gsap.ticker.add(()=>{const p=Math.min(1,pr.v+.015),o=pa.getPointAtLength(L*p);pa.style.strokeDashoffset=L*(1-p);hd.setAttribute('cx',o.x);hd.setAttribute('cy',o.y);sw+=(2.5+Math.min(4,Math.abs(pr.v-lv)*4000)-sw)*.12;lv=pr.v;pa.style.strokeWidth=sw;hd.setAttribute('r',5+sw)});
 if(RM)pr.v=1;else{const q=gsap.quickTo(pr,'v',{duration:.9,ease:'power3'});ScrollTrigger.create({trigger:D.body,start:'top top',end:'bottom bottom',onUpdate:s=>q(s.progress)})}
 $$('[data-lt]').forEach(s=>ScrollTrigger.create({trigger:s,start:'top 50%',end:'bottom 50%',toggleClass:{targets:D.body,className:'lt'}}));
 /* Intro et héros */
 const hl=split($('.hw')),il=split($('.iw'));
 if(!RM){gsap.set(hl,{yPercent:105,'--wg':200});gsap.set('.sub,.hint',{opacity:0,y:20})}
-const heroIn=()=>{if(RM)return;gsap.to(hl,{yPercent:0,'--wg':800,duration:1.3,stagger:.08,ease:'expo.out'});gsap.to('.sub,.hint',{opacity:1,y:0,duration:1,delay:.6,stagger:.15})};
+const heroIn=()=>{if(RM)return;gsap.to(hl,{yPercent:0,'--wg':800,duration:1.3,stagger:.08,ease:'expo.out',onComplete:()=>{D.documentElement.dataset.h=1}});gsap.to('.sub,.hint',{opacity:1,y:0,duration:1,delay:.6,stagger:.15})};
 let seen=0;try{seen=sessionStorage.getItem('nx')}catch(e){}
 if(RM||seen){it.remove();heroIn()}else{
  try{sessionStorage.setItem('nx',1)}catch(e){}
@@ -140,7 +142,7 @@ if(RM||seen){it.remove();heroIn()}else{
 if(!RM)gsap.fromTo(hl,{'--w':100},{'--w':40,ease:'none',stagger:.08,scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:.6}});
 /* Manifeste et changements de champ */
 const mw=split($('.mt'),1);
-if(!RM){gsap.set(mw,{opacity:.16});gsap.to(mw,{opacity:1,stagger:.12,ease:'none',scrollTrigger:{trigger:'#mf',start:'top 50%',end:'bottom 75%',scrub:true}});
+if(!RM){gsap.set(mw,{opacity:.16,yPercent:35,display:'inline-block'});gsap.to(mw,{opacity:1,yPercent:0,stagger:.12,ease:'none',scrollTrigger:{trigger:'#mf',start:'top 50%',end:'bottom 75%',scrub:true}});
  $$('.wipe').forEach(w=>gsap.fromTo($('.fd',w),{clipPath:'circle(0% at 50% 0%)'},{clipPath:'circle(150% at 50% 0%)',ease:'none',scrollTrigger:{trigger:w,start:'top 92%',end:'top 15%',scrub:true}}))}
 /* Croisements */
 const bs=$('.bars');for(let i=0;i<30;i++){const s=D.createElement('span');s.style.height=(25+70*Math.abs(Math.sin(i*.55)*Math.cos(i*.21)))+'%';bs.append(s)}
@@ -175,6 +177,7 @@ if(FP&&!RM){const cu=D.createElement('div');cu.className='cu';D.body.append(cu);
  const mx=gsap.quickTo(cu,'x',{duration:.25}),my=gsap.quickTo(cu,'y',{duration:.25});
  addEventListener('pointermove',e=>{mx(e.clientX);my(e.clientY)});
  $$('a,button').forEach(a=>{a.addEventListener('pointerenter',()=>gsap.to(cu,{scale:1.8,duration:.3}));a.addEventListener('pointerleave',()=>gsap.to(cu,{scale:1,duration:.3}))});
+ $$('.wk').forEach(w=>{w.addEventListener('pointerenter',()=>{cu.textContent='Voir';gsap.to(cu,{scale:2.2,duration:.35})});w.addEventListener('pointerleave',()=>{cu.textContent='';gsap.to(cu,{scale:1,duration:.3})})});
  const b=$('.bt');b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.3,y:(e.clientY-r.top-r.height/2)*.4,duration:.4})});
  b.addEventListener('pointerleave',()=>gsap.to(b,{x:0,y:0,duration:.8,ease:'elastic.out(1,.4)'}));
 }
@@ -186,7 +189,13 @@ mn.addEventListener('click',e=>{if(e.target.closest('a'))mb.click()},true);
 const sb=$('#snd');let au,fl,gn;
 sb.addEventListener('click',()=>{if(!au){au=new(window.AudioContext||window.webkitAudioContext)();fl=au.createBiquadFilter();fl.type='lowpass';gn=au.createGain();gn.gain.value=0;[110,165,220.5].forEach((f,i)=>{const o=au.createOscillator(),g=au.createGain();o.type=i?'sine':'triangle';o.frequency.value=f;g.gain.value=[.5,.3,.2][i];o.connect(g);g.connect(fl);o.start()});fl.connect(gn);gn.connect(au.destination);gsap.ticker.add(()=>{fl.frequency.value=250+pr.v*1500})}
 const on=sb.getAttribute('aria-pressed')!=='true';sb.setAttribute('aria-pressed',on);sb.textContent=on?'Son activé':'Son coupé';au.resume();gn.gain.setTargetAtTime(on?.07:0,au.currentTime,.4)});
+/* Finitions motion */
+$$('.mh,.tv>h2').forEach(h=>{const t=split(h);if(!RM)gsap.fromTo(t,{yPercent:110,'--wg':250},{yPercent:0,'--wg':800,duration:1.1,stagger:.05,ease:'expo.out',scrollTrigger:{trigger:h,start:'top 85%'}})});
+const cw=split($('.ct h2'),1);if(!RM){gsap.set(cw,{opacity:0,yPercent:60,display:'inline-block'});gsap.to(cw,{opacity:1,yPercent:0,stagger:.12,duration:1,ease:'expo.out',scrollTrigger:{trigger:'#ct',start:'top 45%'}})}
+if(FP&&!RM){const hr=$('.hero');hr.addEventListener('pointermove',e=>{if(!D.documentElement.dataset.h)return;hl.forEach(l=>{const r=l.getBoundingClientRect(),d=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2),k=Math.max(0,1-d/(innerWidth*.22));gsap.to(l,{'--wg':800-480*k,duration:.5,overwrite:'auto'})})});hr.addEventListener('pointerleave',()=>gsap.to(hl,{'--wg':800,duration:.8,overwrite:'auto'}));
+ $$('.pn').forEach(p=>{const h=$('h2',p);p.addEventListener('pointermove',e=>{const r=p.getBoundingClientRect();gsap.to(h,{'--w':60+55*Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),duration:.6,overwrite:'auto'})});p.addEventListener('pointerleave',()=>gsap.to(h,{'--w':90,duration:.8,overwrite:'auto'}))})}
 D.fonts&&D.fonts.ready.then(()=>ScrollTrigger.refresh());
 })();
 </script>
 </body></html>
+
