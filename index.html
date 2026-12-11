@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NEXUS — Studio de création</title>
+<meta name='description' content='NEXUS, studio de création fictif : une expérience web de motion design où un fil unique traverse l’image, le mouvement, le code et le son.'><meta name='theme-color' content='#1F2BFF'><meta property='og:title' content='NEXUS — Studio de création'><meta property='og:description' content='Un fil unique traverse l’image, le mouvement, le code et le son.'><meta property='og:type' content='website'>
+<meta name="claude:search" content="Site vitrine d’un studio de création imaginaire, NEXUS, où un fil unique traverse toute la page au scroll. Intro animée, manifeste, quatre scènes plein écran (image, mouvement, code, son), tunnel en perspective, trois projets, méthode en quatre gestes et ambiance sonore activable. Typographie à largeur variable, champs de couleur outremer et brume. Proche d’un portfolio de studio de motion design.">
+<script>document.documentElement.className='js'</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Newsreader:opsz,wght@6..72,300..600&display=swap" rel="stylesheet">
+<style>
+:root{--ou:#1F2BFF;--br:#E6EAF2;--en:#0B1060;--sa:#FFB800;--gb:#8C95B8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ou);scroll-padding-top:env(safe-area-inset-top,0px)}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{position:relative;background:var(--ou);color:var(--br);font:400 1.15rem/1.6 Newsreader,Georgia,serif;overflow-x:clip}
+h1,h2,h3,.c,.nv,.bt,#sk{font-family:Anybody,Impact,Arial,sans-serif;font-weight:700;font-variation-settings:"wdth" var(--w,100),"wght" var(--wg,700)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sa);outline-offset:4px}
+.sk2{position:fixed;left:1rem;top:-5rem;z-index:200;background:var(--sa);color:var(--en);padding:.6rem 1rem}.sk2:focus{top:1rem}
+.nv{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(1.1rem + env(safe-area-inset-top,0px)) clamp(1rem,3vw,2.5rem) 1.1rem;color:#fff;mix-blend-mode:difference;font-size:.95rem;--wg:600;pointer-events:none}
+.nv a{color:inherit;text-decoration:none;margin-left:1.6rem;pointer-events:auto;padding:.5rem 0}.nv .lg{margin:0;--wg:800}
+.thw{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:6}
+.thw path{fill:none;stroke:var(--sa);stroke-width:2.5;stroke-linecap:round;transition:stroke .5s}
+body.lt .thw path{stroke:var(--en)}
+#it{display:none;position:fixed;inset:0;z-index:100;background:var(--ou);color:var(--br);place-items:center;align-content:center}
+.js #it{display:grid}
+.iw{font-size:17vw;display:flex;overflow:hidden;--w:60;--wg:800;line-height:.9;padding-bottom:.08em}
+#it svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}#it path{fill:none;stroke:var(--sa);stroke-width:3;stroke-linecap:round}
+#sk{position:absolute;right:clamp(1rem,3vw,2.5rem);bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));background:none;border:0;color:var(--br);font-size:1rem;cursor:pointer;padding:.8rem}
+.cu{position:fixed;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border:1px solid #fff;border-radius:50%;pointer-events:none;z-index:99;mix-blend-mode:difference}
+.hero{min-height:100svh;display:grid;align-content:end;gap:1.5rem;padding:7rem clamp(1rem,3vw,2.5rem) clamp(1.5rem,4vw,3rem)}
+.hw{font-size:18vw;--w:100;--wg:800;display:flex;line-height:.85;white-space:nowrap;overflow:hidden;padding-bottom:.06em}
+.c{display:inline-block}
+.sub{max-width:24ch;font-size:clamp(1.2rem,2vw,1.6rem)}.hint{justify-self:end;font-size:.95rem;color:var(--gb)}
+.wipe{background:var(--prev);position:relative}
+.fd{background:var(--bg);color:var(--fg,var(--en));padding:clamp(5rem,12vw,10rem) clamp(1rem,3vw,2.5rem);min-height:100svh}
+.mt{font-family:Anybody,Arial,sans-serif;font-size:clamp(2rem,6.2vw,5.6rem);line-height:1.08;font-variation-settings:"wdth" 80,"wght" 450;max-width:18em}
+.hz{overflow:hidden;background:var(--br)}.trk{display:flex;width:400vw}
+.pn{flex:0 0 100vw;min-height:100svh;position:relative;display:grid;padding:clamp(5rem,9vw,8rem) clamp(1rem,3vw,2.5rem);overflow:hidden}
+.pn h2{font-size:clamp(3.4rem,13vw,13rem);--w:90;--wg:800;line-height:.9;position:relative;z-index:2}.pn p{max-width:30ch;position:relative;z-index:2;margin-top:1rem}
+.p1{background:var(--br);color:var(--en);align-content:end}.p1 .ci{position:absolute;right:-8vw;top:8vh;width:min(62vh,52vw);aspect-ratio:1;border-radius:50%;background:var(--ou)}
+.p2{background:var(--ou);align-content:start}.mq{position:absolute;left:0;bottom:6vh;white-space:nowrap;font:800 clamp(6rem,20vw,20rem)/1 Anybody,Impact,sans-serif;color:transparent;-webkit-text-stroke:2px var(--br)}
+.p3{background:var(--en);justify-items:end;text-align:right;align-content:center}.cd{position:absolute;left:clamp(1rem,3vw,2.5rem);top:18vh;font:400 clamp(.85rem,1.4vw,1.15rem)/1.9 ui-monospace,Menlo,Consolas,monospace;color:var(--gb);text-align:left}.cd b{color:var(--sa);font-weight:400}.ln{display:block}
+.p4{background:var(--br);color:var(--en);align-content:start;justify-items:center;text-align:center}.bars{position:absolute;inset:auto 0 0 0;height:46vh;display:flex;align-items:flex-end;gap:.6vw;padding:0 3vw}.bars span{flex:1;background:var(--en);transform-origin:bottom}
+.tn{height:100svh;background:var(--en);color:var(--br);display:grid;place-items:center;perspective:900px;overflow:hidden;position:relative}
+.stg{position:absolute;inset:0;transform-style:preserve-3d}.fr{position:absolute;border:2px solid var(--br);color:var(--br)}.fr:nth-child(3n){border-color:var(--sa)}
+.tx{position:relative;z-index:2;text-align:center;font-size:clamp(2.2rem,7vw,7rem);max-width:11em;--w:100;line-height:1;padding:0 1rem}
+.mh{font-size:clamp(3rem,10vw,10rem);--w:80;--wg:800;line-height:.9;margin-bottom:4rem}
+.sl{list-style:none}.sl li{display:grid;grid-template-columns:3rem 1fr;gap:.5rem 1.5rem;border-top:1px solid var(--en);padding:2.2rem 0;align-items:baseline}
+.sl h3{font-size:clamp(2.2rem,6vw,5rem);--w:60;--wg:700;line-height:1}.sl .n{font:600 1rem Anybody,Arial,sans-serif}.sl p{grid-column:2;max-width:34ch}
+.ct{display:grid;place-items:center;text-align:center;position:relative;overflow:hidden}
+.kn{position:absolute;left:50%;top:50%;width:min(86vw,86vh);translate:-50% -50%;pointer-events:none;overflow:visible}.kn path{fill:none;stroke:var(--sa);stroke-width:.4;stroke-linejoin:round}
+.ct h2{font-size:clamp(2.6rem,8.5vw,8.5rem);max-width:11em;--w:90;line-height:.95;position:relative}
+.bt{display:inline-block;margin-top:3rem;padding:1.2rem 2.4rem;border-radius:99px;background:var(--sa);color:var(--en);text-decoration:none;font-size:1.1rem;position:relative;z-index:2}
+footer{position:absolute;bottom:1.5rem;left:0;right:0;font-size:.9rem;color:var(--gb);padding:0 1rem}
+.mb,.sb{background:none;border:0;color:inherit;font:inherit;padding:.5rem 0;cursor:pointer;pointer-events:auto}.sb{margin-left:1.6rem}.mb{display:none;margin-left:1.2rem}
+.nv a:not(.lg){background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s}.nv a:not(.lg):hover{background-size:100% 1px}
+.mn{position:fixed;inset:0;z-index:49;background:var(--ou);display:flex;flex-direction:column;justify-content:center;gap:.4rem;padding:6rem clamp(1rem,3vw,2.5rem) 3rem}.mn[hidden]{display:none}.mn a{color:var(--br);text-decoration:none;font:800 clamp(2.4rem,12vw,4.5rem)/1.05 Anybody,Impact,sans-serif;font-variation-settings:'wdth' 90}
+.fr{display:flex;padding:.7rem 1rem;font:600 clamp(1rem,2.2vw,1.8rem)/1 Anybody,Arial,sans-serif}.fr:nth-child(3n){color:var(--sa)}
+.tv{background:var(--en);color:var(--br);padding:clamp(5rem,10vw,9rem) clamp(1rem,3vw,2.5rem)}.tv>h2{font-size:clamp(3rem,10vw,10rem);--w:80;--wg:800;line-height:.9;margin-bottom:clamp(3rem,6vw,6rem)}
+.wk{display:grid;gap:1.5rem 4vw;align-items:center;padding:3rem 0;border-top:1px solid var(--gb)}.wk h3{font-size:clamp(2.6rem,8vw,7.5rem);--w:75;--wg:800;line-height:.9}.wk p{max-width:34ch;margin-top:1rem}.wk small{display:block;margin-top:1.2rem;color:var(--gb);font-size:1rem}
+.vs{overflow:hidden;aspect-ratio:4/3;background:var(--ou)}.vi{position:relative;top:-10%;height:120%}.vi::before{content:'';position:absolute;inset:0;transition:transform .9s cubic-bezier(.2,.7,.2,1)}.wk:hover .vi::before{transform:scale(1.07)}
+.v1 .vi::before{background:repeating-radial-gradient(circle at 70% 40%,var(--sa) 0 6px,transparent 6px 26px)}.v2 .vi::before{background:repeating-linear-gradient(100deg,var(--br) 0 14px,transparent 14px 40px)}.v3 .vi::before{background:radial-gradient(var(--sa) 3px,transparent 3.5px) 0 0/28px 28px}
+@media(min-width:800px){.wk{grid-template-columns:1fr 1fr}.wk:nth-child(odd) .vs{order:2}}
+@media(max-height:700px){.cd{display:none}}
+@media(min-width:800px){.sl li{grid-template-columns:5rem 1.2fr 1fr}.sl p{grid-column:3}}
+@media(max-width:799px){.trk{display:block;width:auto}.pn{min-height:88svh;flex:none}.hd{display:none}.mb{display:block}}
+.rm .trk{display:block;width:auto}.rm .pn{min-height:88svh;flex:none}
+</style></head>
+<body>
+<a class="sk2" href="#mf">Aller au contenu</a>
+<div id="it"><h2 class="iw">NEXUS</h2><svg aria-hidden='true'><path/></svg><button id="sk" aria-label="Passer l’intro">Passer</button></div>
+<nav class="nv" aria-label="Navigation"><a class="lg" href="#top">NEXUS</a><div><a class="hd" href="#mf">Manifeste</a><a class="hd" href="#cr">Croisements</a><a class='hd' href='#tv'>Travaux</a><a class='hd' href='#me'>Méthode</a><a class='hd' href='#ct'>Contact</a><button class='sb' id='snd' aria-pressed='false'>Son coupé</button><button class='mb' id='mb' aria-expanded='false' aria-controls='mn'>Menu</button></div></nav><div class='mn' id='mn' hidden><a href='#mf'>Manifeste</a><a href='#cr'>Croisements</a><a href='#tv'>Travaux</a><a href='#me'>Méthode</a><a href='#ct'>Contact</a></div>
+<div class="thw" aria-hidden="true"><svg id="th"><path/></svg></div>
+<main>
+<header id="top" class="hero"><p class="sub">Un studio où l’image, le mouvement, le code et le son se croisent.</p><h1 class="hw">NEXUS</h1><span class="hint">Défiler</span></header>
+<section class="wipe" id="mf" data-lt style="--prev:var(--ou);--bg:var(--br)"><div class="fd"><p class="mt">Une idée n’existe vraiment que lorsqu’elle traverse plusieurs disciplines. Nous tirons un fil entre l’image, le mouvement, le code et le son, jusqu’à ce que le nœud tienne.</p></div></section>
+<section class="hz" id="cr" aria-label="Croisements"><div class="trk">
+<article class="pn p1"><div class="ci" aria-hidden="true"></div><h2>Image</h2><p>Des compositions qui se lisent en une seconde et se souviennent longtemps.</p></article>
+<article class="pn p2"><h2>Mouvement</h2><p>Chaque geste a une durée, un poids, une raison d’être. Rien ne bouge pour décorer.</p><div class="mq" aria-hidden="true"><span>Mouvement Mouvement Mouvement</span></div></article>
+<article class="pn p3"><pre class="cd" aria-hidden="true"><span class="ln"><b>const</b> fil = tirer(image, mouvement);</span><span class="ln">fil.<b>nouer</b>(code, son);</span><span class="ln">gsap.<b>to</b>(fil, { duree: "juste" });</span></pre><h2>Code</h2><p>Du frontend léger, rapide, accessible, où la fluidité est mesurée et non supposée.</p></article>
+<article class="pn p4"><h2>Son</h2><p>Un silence bien placé en dit autant qu’un motif. Les interfaces s’entendent aussi.</p><div class="bars" aria-hidden="true"></div></article>
+</div></section>
+<section class="tn" aria-label="Profondeur"><div class="stg" aria-hidden="true"></div><h2 class="tx">Chaque couche garde sa profondeur.</h2></section>
+<section class='tv' id='tv' aria-label='Travaux'><h2>Travaux</h2>
+<article class='wk v1'><div><h3>Aube</h3><p>Identité animée pour un festival de cinéma de plein air. Un soleil de cercles qui se lève au scroll.</p><small>Identité et motion, 2026</small></div><div class='vs' aria-hidden='true'><div class='vi'></div></div></article>
+<article class='wk v2'><div><h3>Tessitura</h3><p>Site d’un orchestre de chambre. Les lignes d’une partition deviennent la navigation.</p><small>Site web, 2025</small></div><div class='vs' aria-hidden='true'><div class='vi'></div></div></article>
+<article class='wk v3'><div><h3>Relais</h3><p>Application de trajets partagés. Un point qui passe de main en main, du départ à l’arrivée.</p><small>Application mobile, 2025</small></div><div class='vs' aria-hidden='true'><div class='vi'></div></div></article></section>
+<section class="wipe" id="me" data-lt style="--prev:var(--en);--bg:var(--br)"><div class="fd"><h2 class="mh">Quatre gestes</h2>
+<ol class="sl">
+<li><span class="n" aria-hidden="true">1</span><h3>Écouter</h3><p>Comprendre ce que le projet doit faire ressentir, avant de dessiner.</p></li>
+<li><span class="n" aria-hidden="true">2</span><h3>Esquisser</h3><p>Trouver l’idée unique, puis tout ce qui doit disparaître autour d’elle.</p></li>
+<li><span class="n" aria-hidden="true">3</span><h3>Animer</h3><p>Régler les durées, les courbes, les silences. Tester sur le téléphone le plus modeste.</p></li>
+<li><span class="n" aria-hidden="true">4</span><h3>Livrer</h3><p>Un site rapide, accessible, qui tient aussi sans mouvement.</p></li>
+</ol></div></section>
+<section class="wipe" id="ct" style="--prev:var(--br);--bg:var(--ou);--fg:var(--br)"><div class="fd ct"><svg class="kn" viewBox="0 0 100 100" aria-hidden="true"><path/></svg>
+<div><h2>Parlons de ce qui doit se nouer.</h2><a class="bt" href="mailto:lorcendyodg@gmail.com">Écrire au studio</a></div>
+<footer>© 2026 NEXUS Studio. Studio fictif, projet de démonstration.</footer></div></section>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(()=>{
+const D=document,$=(s,c=D)=>c.querySelector(s),$$=(s,c=D)=>[...c.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FP=matchMedia('(pointer:fine)').matches;
+const it=$('#it');
+if(!window.gsap||!window.ScrollTrigger){it.remove();return}
+gsap.registerPlugin(ScrollTrigger);
+if(RM)D.documentElement.classList.add('rm');
+function split(el,w){const t=el.textContent.trim();el.textContent='';if(!w)el.setAttribute('aria-label',t);return(w?t.split(' '):[...t]).map(x=>{const s=D.createElement('span');s.className=w?'wd':'c';if(!w)s.setAttribute('aria-hidden','true');s.textContent=x;el.append(s);if(w)el.append(' ');return s})}
+let ls=null;
+if(!RM&&window.Lenis){ls=new Lenis();ls.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>ls.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(t&&ls){e.preventDefault();ls.scrollTo(t)}}));
+/* Le fil */
+const sv=$('#th'),pa=$('path',sv),pr={v:0};let L=1;
+function build(){const W=D.documentElement.clientWidth,H=D.body.offsetHeight,n=Math.max(6,Math.round(H/650));let px=W*.5,d=`M${px} 0`;
+for(let i=1;i<=n;i++){const y0=H*(i-1)/n,dy=H/n,x=W*(i%2?.88:.1);d+=`C${px} ${y0+dy*.6} ${x} ${y0+dy*.4} ${x} ${y0+dy}`;px=x}
+sv.setAttribute('viewBox',`0 0 ${W} ${H}`);sv.setAttribute('width',W);sv.setAttribute('height',H);pa.setAttribute('d',d);L=pa.getTotalLength();pa.style.strokeDasharray=L}
+ScrollTrigger.addEventListener('refresh',build);build();
+gsap.ticker.add(()=>{pa.style.strokeDashoffset=L*(1-Math.min(1,pr.v+.015))});
+if(RM)pr.v=1;else{const q=gsap.quickTo(pr,'v',{duration:.9,ease:'power3'});ScrollTrigger.create({trigger:D.body,start:'top top',end:'bottom bottom',onUpdate:s=>q(s.progress)})}
+$$('[data-lt]').forEach(s=>ScrollTrigger.create({trigger:s,start:'top 50%',end:'bottom 50%',toggleClass:{targets:D.body,className:'lt'}}));
+/* Intro et héros */
+const hl=split($('.hw')),il=split($('.iw'));
+if(!RM){gsap.set(hl,{yPercent:105,'--wg':200});gsap.set('.sub,.hint',{opacity:0,y:20})}
+const heroIn=()=>{if(RM)return;gsap.to(hl,{yPercent:0,'--wg':800,duration:1.3,stagger:.08,ease:'expo.out'});gsap.to('.sub,.hint',{opacity:1,y:0,duration:1,delay:.6,stagger:.15})};
+let seen=0;try{seen=sessionStorage.getItem('nx')}catch(e){}
+if(RM||seen){it.remove();heroIn()}else{
+ try{sessionStorage.setItem('nx',1)}catch(e){}
+ ls&&ls.stop();
+ const ip=$('path',it);ip.setAttribute('pathLength',1);ip.style.strokeDasharray=1;
+ const tl=gsap.timeline({onComplete(){it.remove();ls&&ls.start()}});
+ tl.fromTo(il,{yPercent:110,'--w':40},{yPercent:0,'--w':130,duration:1.2,stagger:.08,ease:'expo.out'})
+  
+  .to(il,{'--w':80,duration:.7,ease:'power3.inOut'},'>-.1').add(()=>{const r=il[2].getBoundingClientRect(),W=innerWidth,cx=r.left+r.width/2,cy=r.top+r.height/2,k=r.height*.62;ip.setAttribute('d',`M0 ${cy+k*1.2}Q${cx-k*2} ${cy+k*1.2} ${cx-k} ${cy}A${k} ${k} 0 1 1 ${cx+k} ${cy}A${k} ${k} 0 1 1 ${cx-k} ${cy}C${cx} ${cy+k*1.5} ${cx+k*2} ${cy+k*.5} ${W} ${cy-k*.8}`)}).fromTo(ip,{strokeDashoffset:1},{strokeDashoffset:0,duration:1.1,ease:'power2.inOut'})
+  .to(it,{yPercent:-100,duration:1,ease:'expo.inOut'},'>.15')
+  .add(heroIn,'>-.55');
+ $('#sk').onclick=()=>tl.timeScale(5);
+}
+if(!RM)gsap.fromTo(hl,{'--w':100},{'--w':40,ease:'none',stagger:.08,scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:.6}});
+/* Manifeste et changements de champ */
+const mw=split($('.mt'),1);
+if(!RM){gsap.set(mw,{opacity:.16});gsap.to(mw,{opacity:1,stagger:.12,ease:'none',scrollTrigger:{trigger:'#mf',start:'top 50%',end:'bottom 75%',scrub:true}});
+ $$('.wipe').forEach(w=>gsap.fromTo($('.fd',w),{clipPath:'circle(0% at 50% 0%)'},{clipPath:'circle(150% at 50% 0%)',ease:'none',scrollTrigger:{trigger:w,start:'top 92%',end:'top 15%',scrub:true}}))}
+/* Croisements */
+const bs=$('.bars');for(let i=0;i<30;i++){const s=D.createElement('span');s.style.height=(25+70*Math.abs(Math.sin(i*.55)*Math.cos(i*.21)))+'%';bs.append(s)}
+if(!RM)gsap.matchMedia().add('(min-width:800px)',()=>{
+ const trk=$('.trk'),dist=()=>trk.scrollWidth-innerWidth;
+ const h=gsap.to(trk,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.hz',pin:true,scrub:.6,end:()=>'+='+dist(),invalidateOnRefresh:true}});
+ const at=(t,s,e)=>({trigger:t,containerAnimation:h,scrub:true,start:s,end:e});
+ gsap.to('.p1 .ci',{scale:2.4,ease:'none',scrollTrigger:at('.p1','left left','right left')});
+ gsap.fromTo('.mq span',{xPercent:12},{xPercent:-45,ease:'none',scrollTrigger:at('.p2','left right','right left')});
+ gsap.fromTo('.ln',{opacity:.08},{opacity:1,stagger:.3,ease:'none',scrollTrigger:at('.p3','left 75%','left 25%')});
+ gsap.fromTo('.bars span',{scaleY:.06},{scaleY:1,stagger:{each:.03,from:'center'},ease:'none',scrollTrigger:at('.p4','left 85%','left 20%')});
+});
+/* Profondeur */
+const stg=$('.stg'),fr=[];
+for(let i=0;i<7;i++){const f=D.createElement('div');f.className='fr';f.style.inset=(6+i*4.5)+'%';f.textContent=['Forme','Rythme','Matière','Lumière','Geste','Écho','Fil'][i];stg.append(f);fr.push(f)}
+if(!RM){
+ gsap.set(fr,{z:-2600,opacity:0});
+ const tl=gsap.timeline({scrollTrigger:{trigger:'.tn',pin:true,scrub:.7,start:'top top',end:'+=160%'}});
+ fr.forEach((f,i)=>tl.to(f,{keyframes:{'0%':{z:-2600,opacity:0},'25%':{z:-1775,opacity:1},'75%':{z:-125,opacity:1},'100%':{z:700,opacity:0},easeEach:'none'},duration:1.1},i*.18));
+ tl.fromTo('.tx',{'--w':50},{'--w':105,ease:'none',duration:2.2},0);
+ if(FP){const rx=gsap.quickTo(stg,'rotationX',{duration:.8}),ry=gsap.quickTo(stg,'rotationY',{duration:.8});addEventListener('pointermove',e=>{ry((e.clientX/innerWidth-.5)*10);rx(-(e.clientY/innerHeight-.5)*8)})}
+}
+/* Méthode */
+if(!RM)$$('.sl h3').forEach(h=>gsap.fromTo(h,{'--w':50},{'--w':125,ease:'none',scrollTrigger:{trigger:h,start:'top 90%',end:'top 40%',scrub:true}}));
+/* Nœud final */
+const kn=$('.kn path');let d='';
+for(let i=0;i<=240;i++){const t=i/240*Math.PI*2;d+=(i?'L':'M')+(50+16*(Math.sin(t)+2*Math.sin(2*t))).toFixed(1)+' '+(50+16*(Math.cos(t)-2*Math.cos(2*t))).toFixed(1)}
+kn.setAttribute('d',d);kn.setAttribute('pathLength',1);kn.style.strokeDasharray=1;
+if(RM)kn.style.strokeDashoffset=0;else gsap.fromTo(kn,{strokeDashoffset:1},{strokeDashoffset:0,ease:'none',scrollTrigger:{trigger:'#ct',start:'top 60%',end:'center center',scrub:true}});
+/* Curseur et bouton magnétique */
+if(FP&&!RM){const cu=D.createElement('div');cu.className='cu';D.body.append(cu);
+ const mx=gsap.quickTo(cu,'x',{duration:.25}),my=gsap.quickTo(cu,'y',{duration:.25});
+ addEventListener('pointermove',e=>{mx(e.clientX);my(e.clientY)});
+ $$('a,button').forEach(a=>{a.addEventListener('pointerenter',()=>gsap.to(cu,{scale:1.8,duration:.3}));a.addEventListener('pointerleave',()=>gsap.to(cu,{scale:1,duration:.3}))});
+ const b=$('.bt');b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();gsap.to(b,{x:(e.clientX-r.left-r.width/2)*.3,y:(e.clientY-r.top-r.height/2)*.4,duration:.4})});
+ b.addEventListener('pointerleave',()=>gsap.to(b,{x:0,y:0,duration:.8,ease:'elastic.out(1,.4)'}));
+}
+$$('.wk').forEach(w=>{if(RM)return;const v=$('.vs',w),i=$('.vi',w);gsap.fromTo(v,{clipPath:'inset(0 0 100% 0)'},{clipPath:'inset(0 0 0% 0)',ease:'power2.out',scrollTrigger:{trigger:w,start:'top 80%',end:'top 35%',scrub:true}});gsap.fromTo(i,{yPercent:-8},{yPercent:8,ease:'none',scrollTrigger:{trigger:w,start:'top bottom',end:'bottom top',scrub:true}})});
+/* Menu mobile */
+const mb=$('#mb'),mn=$('#mn');mb.addEventListener('click',()=>{const o=mn.hidden;mn.hidden=!o;mb.setAttribute('aria-expanded',o);mb.textContent=o?'Fermer':'Menu';if(ls)o?ls.stop():ls.start();D.body.style.overflow=o?'hidden':''});
+mn.addEventListener('click',e=>{if(e.target.closest('a'))mb.click()},true);
+/* Son : activé seulement sur clic */
+const sb=$('#snd');let au,fl,gn;
+sb.addEventListener('click',()=>{if(!au){au=new(window.AudioContext||window.webkitAudioContext)();fl=au.createBiquadFilter();fl.type='lowpass';gn=au.createGain();gn.gain.value=0;[110,165,220.5].forEach((f,i)=>{const o=au.createOscillator(),g=au.createGain();o.type=i?'sine':'triangle';o.frequency.value=f;g.gain.value=[.5,.3,.2][i];o.connect(g);g.connect(fl);o.start()});fl.connect(gn);gn.connect(au.destination);gsap.ticker.add(()=>{fl.frequency.value=250+pr.v*1500})}
+const on=sb.getAttribute('aria-pressed')!=='true';sb.setAttribute('aria-pressed',on);sb.textContent=on?'Son activé':'Son coupé';au.resume();gn.gain.setTargetAtTime(on?.07:0,au.currentTime,.4)});
+D.fonts&&D.fonts.ready.then(()=>ScrollTrigger.refresh());
+})();
+</script>
+</body></html>
