@@ -112,6 +112,8 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 @media(min-width:800px){.trk{width:300vw}}
 .imm{position:absolute;z-index:3;left:clamp(1rem,3vw,2.5rem);bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));background:none;border:1px solid var(--br);color:var(--br);border-radius:99px;padding:.6rem 1.1rem;font:600 .9rem Anybody,Arial,sans-serif;cursor:pointer;transition:transform .2s}.imm:active{transform:scale(.95)}
+.sv,.hw{touch-action:pan-y}
+.wipe{background:transparent!important}.fd,.hz,.imw,.tn{border-radius:34px 34px 0 0}.fd{box-shadow:0 -24px 60px -20px rgba(0,0,30,.45)}.pin-spacer{position:relative}.thw{z-index:20}
 </style></head>
 <body>
 <a class="sk2" href="#mf">Aller au contenu</a>
@@ -127,7 +129,7 @@ a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 <article class="pn p3"><pre class="cd" aria-hidden="true"><span class="ln"><b>const</b> fil = tirer(interface, mouvement);</span><span class="ln">fil.<b>nouer</b>(code);</span><span class="ln">gsap.<b>to</b>(fil, { duree: "juste" });</span></pre><h2>Code créatif</h2><p>Des interactions qui donnent une vraie personnalité au site.</p></article>
 </div></section>
 <section class="im" id="ex" aria-label="Expériences : voir, bouger, ressentir"><div class="imw"><canvas class="sc" aria-hidden="true"></canvas><h2 class="sr">Expériences</h2>
-<p class="imk" aria-hidden="true">Expériences</p><div class="imt" aria-hidden="true"><h2 class="imh" id="imh">Voir.</h2><p class="imp">Des univers digitaux qu’on a envie de découvrir.</p></div><div class="imb" aria-hidden="true"><i></i></div><button class="imm" type="button" aria-pressed="true">Son activé</button></div></section>
+<p class="imk" aria-hidden="true">Expériences</p><div class="imt" aria-hidden="true"><h2 class="imh" id="imh">Voir.</h2><p class="imp">Des univers digitaux qu’on a envie de découvrir.</p></div><button class="imm" type="button" aria-pressed="true">Son activé</button></div></section>
 <section class="tn" aria-label="Profondeur"><div class="stg" aria-hidden="true"></div><h2 class="tx">Voir. Bouger. Ressentir.</h2></section>
 <section class='wipe' id='lb' style='--prev:var(--en);--bg:var(--ou);--fg:var(--br)'><div class='fd'><h2 class='lh'>Pochettes</h2>
 <p class='lbn'>Survole ou touche une pochette pour sortir le disque.</p>
@@ -197,7 +199,7 @@ if(!RM)gsap.fromTo(hl,{'--w':100},{'--w':40,ease:'none',stagger:.08,scrollTrigge
 /* Manifeste et changements de champ */
 const mw=split($('.mt'),1);
 if(!RM){gsap.set(mw,{opacity:.16,yPercent:35,display:'inline-block'});gsap.to(mw,{opacity:1,yPercent:0,stagger:.12,ease:'none',scrollTrigger:{trigger:'#mf',start:'top 50%',end:'bottom 75%',scrub:true}});
- $$('.wipe').forEach(w=>gsap.fromTo($('.fd',w),{clipPath:'circle(0% at 50% 0%)'},{clipPath:'circle(150% at 50% 0%)',ease:'none',scrollTrigger:{trigger:w,start:'top 92%',end:'top 15%',scrub:true}}))}
+ }
 /* Croisements */
 if(!RM)gsap.matchMedia().add('(min-width:800px)',()=>{
  const trk=$('.trk'),dist=()=>trk.scrollWidth-innerWidth;
@@ -209,7 +211,7 @@ if(!RM)gsap.matchMedia().add('(min-width:800px)',()=>{
  
 });
 /* Immersion : un voyage au défilement, Voir → Bouger → Ressentir, avant de continuer la page */
-(()=>{const w=$('.imw'),cv=$('.sc'),g=cv.getContext('2d'),imh=$('#imh'),imp=$('.imp'),imk=$('.imk'),ib=$('.imb i');
+(()=>{const w=$('.imw'),cv=$('.sc'),g=cv.getContext('2d'),imh=$('#imh'),imp=$('.imp'),imk=$('.imk');
  let W=0,H=0,run=false,mx=0,my=0,tx=0,ty=0,tp=RM?1:0,J=RM?1:0,en=.5,burst=0,lpv=0,cw='',lastRing=0,lt=0;
  const rings=[],NS=innerWidth<700?150:260,S=Array.from({length:NS},()=>({a:Math.random()*6.2832,r:Math.random(),s:.4+Math.random()*.9})),P=Array.from({length:60},()=>({x:Math.random(),y:Math.random(),z:.2+Math.random()*.8,s:.0004+Math.random()*.0008}));
  const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ez=x=>x*x*(3-2*x),C=a=>'rgba(238,235,228,'+a+')',O=a=>'rgba(255,154,31,'+a+')';
@@ -222,7 +224,7 @@ if(!RM)gsap.matchMedia().add('(min-width:800px)',()=>{
   au.resume();const t=au.currentTime,f=NT[Math.min(9,Math.floor(xr*10))]*(yr<.35?2:1),e=au.createGain();e.gain.setValueAtTime(.0001,t);e.gain.exponentialRampToValueAtTime(.26,t+.012);e.gain.exponentialRampToValueAtTime(.0001,t+1.9);e.connect(mg);e.connect(dl);
   [[f,'sine',1],[f*2.005,'triangle',.22],[f*3.01,'sine',.08]].forEach(([fr,ty,gv])=>{const o=au.createOscillator(),gg=au.createGain();o.type=ty;o.frequency.value=fr;gg.gain.value=gv;o.connect(gg);gg.connect(e);o.start(t);o.stop(t+2)});
   const b=au.createOscillator(),bg=au.createGain();b.type='sine';b.frequency.setValueAtTime(120,t);b.frequency.exponentialRampToValueAtTime(42,t+.35);bg.gain.setValueAtTime(.0001,t);bg.gain.exponentialRampToValueAtTime(.38,t+.01);bg.gain.exponentialRampToValueAtTime(.0001,t+.45);b.connect(bg);bg.connect(mg);b.start(t);b.stop(t+.5)}catch(err){}}
- const mb2=$('.imm');mb2.addEventListener('pointerdown',e=>e.stopPropagation());mb2.addEventListener('click',()=>{NXM.m=!NXM.m;syncBtn()});
+ const mb2=$('.imm:not(.hm)');mb2.addEventListener('pointerdown',e=>e.stopPropagation());mb2.addEventListener('click',()=>{NXM.m=!NXM.m;syncBtn()});
  w.addEventListener('pointerdown',e=>{const[x,y]=pos(e);tx=x;ty=y;burst=1;rings.push({t:lt,x,y});ping(x/W,y/H)});
  w.addEventListener('pointerleave',()=>{tx=W/2;ty=H/2});
  function word(x){if(x===cw)return;cw=x;imh.textContent=x;if(!RM)gsap.fromTo(imh,{yPercent:35,opacity:0,'--wg':200},{yPercent:0,opacity:1,'--wg':800,duration:.9,ease:'expo.out',overwrite:'auto'})}
@@ -246,7 +248,7 @@ if(!RM)gsap.matchMedia().add('(min-width:800px)',()=>{
   const d=ez(cl((J-.4)/.32));for(const s of S){s.r+=.004*s.s*(1+en)*(.4+d*5);if(s.r>1){s.r=.02;s.a=Math.random()*6.2832}}
   for(const p of P){p.y-=p.s*(1+en*3);if(p.y<0){p.y=1;p.x=Math.random()}}
   word(J<.2?'Voir.':J<.48?'Bouger.':J<.84?'Ressentir.':'Expériences');
-  const fin=ez(cl((J-.86)/.1));imp.style.opacity=fin;imp.style.transform='translateY('+(1-fin)*20+'px)';imk.style.opacity=1-fin;ib.style.transform='scaleY('+J+')';
+  const fin=ez(cl((J-.86)/.1));imp.style.opacity=fin;imp.style.transform='translateY('+(1-fin)*20+'px)';imk.style.opacity=1-fin;
   try{draw(t)}catch(err){}};
  size();addEventListener('resize',size);ScrollTrigger.addEventListener('refresh',size);
  new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run&&RM){en=.6;word('Expériences');imp.style.opacity=1;imk.style.opacity=0;draw(2)}}).observe(w);
@@ -293,11 +295,13 @@ if(FP&&!RM){const hr=$('.hero');hr.addEventListener('pointermove',e=>{if(!D.docu
  $$('.pn').forEach(p=>{const h=$('h2',p);p.addEventListener('pointermove',e=>{const r=p.getBoundingClientRect();gsap.to(h,{'--w':60+55*Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),duration:.6,overwrite:'auto'})});p.addEventListener('pointerleave',()=>gsap.to(h,{'--w':90,duration:.8,overwrite:'auto'}))})}
 /* Équivalents tactiles du survol : un appui fait bouger comme le curseur sur ordinateur */
 if(!RM&&!FP){
- $$('.sv').forEach(s=>{const c=$('.cv',s);
-  s.addEventListener('click',()=>{s.classList.toggle('on');gsap.fromTo(c,{rotationY:-16,scale:.96},{rotationY:0,scale:1,duration:1.1,ease:'elastic.out(1,.45)',overwrite:'auto'})});
-  s.addEventListener('pointerdown',e=>{const r=s.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;gsap.to(c,{rotationY:x*22,rotationX:-y*22,scale:.97,duration:.25,overwrite:'auto'})});
-  ['pointerup','pointercancel'].forEach(ev=>s.addEventListener(ev,()=>gsap.to(c,{rotationX:0,rotationY:0,scale:1,duration:.9,ease:'elastic.out(1,.45)',overwrite:'auto'})))});
- $('.hero').addEventListener('pointerdown',e=>{if(!D.documentElement.dataset.h)return;hl.forEach(l=>{const r=l.getBoundingClientRect(),d=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2),k=Math.max(0,1-d/(innerWidth*.5));gsap.fromTo(l,{'--wg':800},{'--wg':800-520*k,duration:.3,yoyo:true,repeat:1,ease:'power2.out',delay:d/innerWidth*.25,overwrite:'auto'})})});
+ /* Pochettes : on glisse le doigt dessus, elles penchent vers lui, le disque sort et tourne, puis tout revient quand on lâche */
+ {let cur=null,act=false;const rest=x=>{x.classList.remove('on');gsap.to($('.cv',x),{rotationX:0,rotationY:0,scale:1,duration:.9,ease:'elastic.out(1,.45)',overwrite:'auto'})};
+  const over=e=>{const el=D.elementFromPoint(e.clientX,e.clientY),x=el&&el.closest?el.closest('.sv'):null;if(x!==cur){if(cur)rest(cur);cur=x;if(x)x.classList.add('on')}
+   if(x){const r=x.getBoundingClientRect();gsap.to($('.cv',x),{rotationY:((e.clientX-r.left)/r.width-.5)*26,rotationX:-((e.clientY-r.top)/r.height-.5)*26,scale:.97,duration:.3,overwrite:'auto'})}};
+  addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;act=true;over(e)},{passive:true});
+  addEventListener('pointermove',e=>{if(act&&e.pointerType!=='mouse')over(e)},{passive:true});
+  ['pointerup','pointercancel'].forEach(ev=>addEventListener(ev,()=>{act=false;if(cur){const x=cur;cur=null;setTimeout(()=>rest(x),700)}},{passive:true}))}
  $$('.pn').forEach(p=>{const h=$('h2',p);p.addEventListener('pointerdown',()=>gsap.fromTo(h,{'--w':90},{'--w':125,duration:.5,yoyo:true,repeat:1,ease:'power2.inOut',overwrite:'auto'}))});
 }
 /* Son de bulles d'eau : le passage d'une lettre du grand NEXUS à une autre fait « bloup » */
@@ -308,14 +312,16 @@ function bubble(i){const c=NXM.ctx;if(NXM.m||!c||c.state!=='running')return;cons
   o.frequency.setValueAtTime(f0,t+dt);o.frequency.exponentialRampToValueAtTime(f0*2.1,t+dt+.07);
   g.gain.setValueAtTime(.0001,t+dt);g.gain.exponentialRampToValueAtTime(.16*v,t+dt+.006);g.gain.exponentialRampToValueAtTime(.0001,t+dt+.16);
   o.connect(f);f.connect(g);g.connect(NXM.mg);g.connect(NXM.dl);o.start(t+dt);o.stop(t+dt+.2)})}
-['pointerdown','keydown','touchend'].forEach(ev=>addEventListener(ev,()=>{const c=nxCtx();if(c&&c.state==='suspended')c.resume().then(syncBtn);syncBtn()},{capture:true,passive:true}));
+['pointerdown','keydown','touchend'].forEach(ev=>addEventListener(ev,()=>{if(ev!=='touchend')NXM.pre=!!(NXM.ctx&&NXM.ctx.state==='running');const c=nxCtx();if(c&&c.state==='suspended')c.resume().then(syncBtn);syncBtn()},{capture:true,passive:true}));
 let hcur=-1,hlast=0;const hit=e=>hl.findIndex(l=>{const r=l.getBoundingClientRect(),py=r.height*.15;return e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top-py&&e.clientY<=r.bottom+py});
 const hero=$('.hero');
-hero.addEventListener('pointermove',e=>{if(!D.documentElement.dataset.h||e.pointerType==='touch')return;const i=hit(e);if(i!==hcur){hcur=i;if(i>=0&&e.timeStamp-hlast>60){hlast=e.timeStamp;bubble(i)}}});
+const wgt=e=>hl.forEach(l=>{const r=l.getBoundingClientRect(),d=Math.hypot(e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2),k=Math.max(0,1-d/(innerWidth*.3));gsap.to(l,{'--wg':800-520*k,duration:.35,overwrite:'auto'})});
+['pointerup','pointercancel'].forEach(ev=>hero.addEventListener(ev,e=>{if(e.pointerType!=='mouse'&&!RM)gsap.to(hl,{'--wg':800,duration:.8,overwrite:'auto'})}));
+hero.addEventListener('pointermove',e=>{if(!D.documentElement.dataset.h)return;if(e.pointerType!=='mouse'&&!RM)wgt(e);const i=hit(e);if(i!==hcur){hcur=i;if(i>=0&&e.timeStamp-hlast>60){hlast=e.timeStamp;bubble(i)}}});
 hero.addEventListener('pointerleave',()=>{hcur=-1});
-hero.addEventListener('pointerdown',e=>{if(!D.documentElement.dataset.h)return;const i=hit(e);if(i>=0)bubble(i)});
+hero.addEventListener('pointerdown',e=>{if(!D.documentElement.dataset.h)return;if(e.pointerType!=='mouse'&&!RM)wgt(e);const i=hit(e);if(i>=0)bubble(i)});
 const hm=$('.hm');hm.addEventListener('pointerdown',e=>e.stopPropagation());
-hm.addEventListener('click',()=>{const c=nxCtx();if(c&&c.state!=='running'){c.resume().then(()=>{NXM.m=false;syncBtn();bubble(2)});return}NXM.m=!NXM.m;syncBtn();if(!NXM.m)bubble(2)});
+hm.addEventListener('click',()=>{if(!NXM.pre){NXM.m=false;const c=nxCtx(),go=()=>{syncBtn();bubble(2)};c&&c.state!=='running'?c.resume().then(go):go();return}NXM.m=!NXM.m;syncBtn();if(!NXM.m)bubble(2)});
 /* Fenêtre d'écriture : l'adresse n'est jamais affichée ; Gmail et WhatsApp sont de vrais liens */
 const AD=['lorcendyodg','gmail.com'].join('@'),dg=$('#wr'),st=$('#wst'),enc=encodeURIComponent;
 const su='Projet avec NEXUS',bd=()=>$('#wm').value+'\n\n'+$('#wn').value;
@@ -330,6 +336,17 @@ $('#wgm').addEventListener('click',upd);
 $('#wml').addEventListener('click',upd);
 $('#wcp').addEventListener('click',()=>{const ok=()=>st.textContent='Adresse copiée.';const fb=()=>{const t=D.createElement('textarea');t.value=AD;t.style.cssText='position:fixed;opacity:0';D.body.append(t);t.select();try{D.execCommand('copy');ok()}catch(e){st.textContent='Copie impossible, utilise Gmail.'}t.remove()};
  navigator.clipboard?navigator.clipboard.writeText(AD).then(ok,fb):fb()});
+/* Transitions en cartes : chaque page monte par-dessus la précédente, qui reste en place, recule et s'assombrit */
+let stk=[];
+function stack(){stk.forEach(t=>t.kill());stk=[];const kids=[...$('main').children].filter(k=>k.offsetHeight>0);
+ kids.forEach((k,i)=>{k.style.position='relative';k.style.zIndex=i+1;k.style.transform='';k.style.filter=''});
+ if(RM)return;
+ kids.forEach((cur,i)=>{if(!i)return;const prev=kids[i-1];
+  const set=p=>{prev.style.transformOrigin='50% 100%';prev.style.transform=p<=0?'':'translate3d(0,'+innerHeight*p+'px,0) scale('+(1-.1*p)+')';prev.style.filter=p<=0?'':'brightness('+(1-.55*p)+')'};
+  stk.push(ScrollTrigger.create({trigger:cur,start:'top bottom',end:'top top',onUpdate:t=>set(t.progress),onLeave:()=>set(1),onLeaveBack:()=>set(0),onRefresh:t=>set(t.progress)}))})}
+const rs=()=>{ScrollTrigger.sort&&ScrollTrigger.sort();ScrollTrigger.refresh();stack()};
+matchMedia('(min-width:800px)').addEventListener('change',()=>setTimeout(rs,80));
+addEventListener('load',rs);stack();
 D.fonts&&D.fonts.ready.then(()=>ScrollTrigger.refresh());
 })();
 </script>
